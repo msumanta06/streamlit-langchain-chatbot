@@ -23,7 +23,9 @@ for message in st.session_state.chat_history:
 
 # llm initiate
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    #model="llama-3.3-70b-versatile",
+    #model="openai/gpt-oss-120b",
+    model="openai/gpt-oss-20b",
     temperature=0.0,
 )
 
